@@ -1,6 +1,6 @@
 # About
 
-pulse is part of [vascular](https://github.com/BaoTNguyen/vascular), the software factory
+pulse is part of [vascular](https://github.com/BaoTNguyen/vascular-v1), the software factory
 monorepo. This repo acts as the event log every component writes to and every reader
 queries.
 
