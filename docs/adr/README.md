@@ -1,7 +1,7 @@
 # Decisions
 
 Why pulse is shaped the way it is, one file per decision in trimmed MADR 4.
-Format and rules: [vascular/docs/adr](https://github.com/BaoTNguyen/vascular/tree/main/docs/adr).
+Format and rules: [vascular/docs/adr](https://github.com/BaoTNguyen/vascular-v1/tree/main/docs/adr).
 The "In force" table is generated from each record's front matter: run
 `python3 docs/adr/index.py` after adding or superseding one. CI fails when the
 table is stale.
@@ -24,7 +24,7 @@ table is stale.
 
 | Decision | Date |
 |---|---|
-| [A feature lives in the repo whose question it answers](https://github.com/BaoTNguyen/vascular/blob/main/docs/adr/2026-07-20-ownership-by-question.md) | 2026-07-20 |
-| [Seams are pinned by contract tests in each repo](https://github.com/BaoTNguyen/vascular/blob/main/docs/adr/2026-07-20-contract-tests.md) | 2026-07-20 |
-| [GitHub enforces PR plus CI on main](https://github.com/BaoTNguyen/vascular/blob/main/docs/adr/2026-10-30-protect-main.md) | 2026-10-30 |
-| [Plan text reaches pulse as artifacts](https://github.com/BaoTNguyen/vascular/blob/main/docs/adr/2026-10-30-planning-data-in-pulse.md) | 2026-10-30 |
+| [A feature lives in the repo whose question it answers](https://github.com/BaoTNguyen/vascular-v1/blob/main/docs/adr/2026-07-20-ownership-by-question.md) | 2026-07-20 |
+| [Seams are pinned by contract tests in each repo](https://github.com/BaoTNguyen/vascular-v1/blob/main/docs/adr/2026-07-20-contract-tests.md) | 2026-07-20 |
+| [GitHub enforces PR plus CI on main](https://github.com/BaoTNguyen/vascular-v1/blob/main/docs/adr/2026-10-30-protect-main.md) | 2026-10-30 |
+| [Plan text reaches pulse as artifacts](https://github.com/BaoTNguyen/vascular-v1/blob/main/docs/adr/2026-10-30-planning-data-in-pulse.md) | 2026-10-30 |
